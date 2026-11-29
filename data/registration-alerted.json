@@ -2046,7 +2046,8 @@
       "registrationOpenedAt": "2026-11-28T01:30:00.000Z",
       "title": "Middle Schools 5v5 Runs",
       "startDatetime": "2026-12-04T18:30:00.000Z",
-      "issueNumber": 333
+      "issueNumber": 333,
+      "issueClosedAt": "2026-11-29T08:55:46.310Z"
     },
     "cal-cce07fc815e844eab5dc68af8029": {
       "notifiedAt": "2026-11-28T18:00:06Z",

@@ -2062,7 +2062,8 @@
       "registrationOpenedAt": "2026-11-28T20:00:00.000Z",
       "title": "Shot Doctor - Middle School (+HS)",
       "startDatetime": "2026-12-05T13:00:00.000Z",
-      "issueNumber": 336
+      "issueNumber": 336,
+      "issueClosedAt": "2026-11-29T20:00:30.666Z"
     },
     "cal-35f16d5ecfca4abf86a9fc03624e": {
       "notifiedAt": "2026-11-29T19:00:08Z",

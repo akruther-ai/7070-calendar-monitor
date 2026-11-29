@@ -7,7 +7,7 @@
     "startDate": "2026-11-29",
     "endDate": "2026-12-26"
   },
-  "count": 304,
+  "count": 306,
   "items": [
     {
       "uuid": "cal-3ba365e5e9f747aa8ef6d6de26b2",
@@ -246,48 +246,6 @@
       "isAllDay": false,
       "startDatetime": "2026-11-29T15:30:00.000Z",
       "endDatetime": "2026-11-29T16:00:00.000Z",
-      "calendarItemType": {
-        "uuid": "a0ed7304a452376769ab4c4666cdf828",
-        "name": "Shooting Machine Access",
-        "color": "#61BAFC",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": null,
-      "assistantCoach": null,
-      "__typename": "PublicCalendarItem"
-    },
-    {
-      "uuid": "cal-06ef97d6b8ae4e3f94905b373b9c",
-      "title": "Shooting Machine",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-11-29T16:00:00.000Z",
-      "endDatetime": "2026-11-29T16:30:00.000Z",
-      "calendarItemType": {
-        "uuid": "a0ed7304a452376769ab4c4666cdf828",
-        "name": "Shooting Machine Access",
-        "color": "#61BAFC",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": null,
-      "assistantCoach": null,
-      "__typename": "PublicCalendarItem"
-    },
-    {
-      "uuid": "cal-dea2cfde965845b1a6e60a280ab8",
-      "title": "Shooting Machine",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-11-29T16:30:00.000Z",
-      "endDatetime": "2026-11-29T17:00:00.000Z",
       "calendarItemType": {
         "uuid": "a0ed7304a452376769ab4c4666cdf828",
         "name": "Shooting Machine Access",
@@ -1943,6 +1901,45 @@
         "lastName": "Rinnels",
         "__typename": "Profile"
       },
+      "assistantCoach": null,
+      "__typename": "PublicCalendarItem"
+    },
+    {
+      "uuid": "cal-b0785026e6444283a089b51d659a",
+      "title": "IPT High School Underclassmen",
+      "type": "Class",
+      "isAllDay": false,
+      "startDatetime": "2026-12-05T16:00:00.000Z",
+      "endDatetime": "2026-12-05T17:00:00.000Z",
+      "calendarItemType": {
+        "uuid": "calitemtype_5065014b3c347fa10a21",
+        "name": "I'M-Possible Training, HS Underclassmen",
+        "color": "#d0021b",
+        "__typename": "CalendarItemType"
+      },
+      "location": null,
+      "mainCoach": null,
+      "assistantCoach": null,
+      "__typename": "PublicCalendarItem"
+    },
+    {
+      "uuid": "cal-17b0ea83503e4513a3d1ce4a0e3f",
+      "title": "IPT High School Upperclassmen",
+      "type": "Class",
+      "isAllDay": false,
+      "startDatetime": "2026-12-05T17:00:00.000Z",
+      "endDatetime": "2026-12-05T18:00:00.000Z",
+      "calendarItemType": {
+        "uuid": "calitemtype_7a8ffd0d880a9c585521",
+        "name": "I'M-Possible Training, HS Upperclassmen",
+        "color": "#f8e71c",
+        "__typename": "CalendarItemType"
+      },
+      "location": {
+        "uuid": "location_139d2de9e2a0bf",
+        "__typename": "CalendarItemLocation"
+      },
+      "mainCoach": null,
       "assistantCoach": null,
       "__typename": "PublicCalendarItem"
     },
@@ -3803,6 +3800,45 @@
         "lastName": "Scott",
         "__typename": "Profile"
       },
+      "assistantCoach": null,
+      "__typename": "PublicCalendarItem"
+    },
+    {
+      "uuid": "cal-75ab65fdc06b47d7a4cdfb5fb235",
+      "title": "IPT High School Underclassmen",
+      "type": "Class",
+      "isAllDay": false,
+      "startDatetime": "2026-12-12T16:00:00.000Z",
+      "endDatetime": "2026-12-12T17:00:00.000Z",
+      "calendarItemType": {
+        "uuid": "calitemtype_5065014b3c347fa10a21",
+        "name": "I'M-Possible Training, HS Underclassmen",
+        "color": "#d0021b",
+        "__typename": "CalendarItemType"
+      },
+      "location": null,
+      "mainCoach": null,
+      "assistantCoach": null,
+      "__typename": "PublicCalendarItem"
+    },
+    {
+      "uuid": "cal-1140dd30f8c74c7abe8b34324ead",
+      "title": "IPT High School Upperclassmen",
+      "type": "Class",
+      "isAllDay": false,
+      "startDatetime": "2026-12-12T17:00:00.000Z",
+      "endDatetime": "2026-12-12T18:00:00.000Z",
+      "calendarItemType": {
+        "uuid": "calitemtype_7a8ffd0d880a9c585521",
+        "name": "I'M-Possible Training, HS Upperclassmen",
+        "color": "#f8e71c",
+        "__typename": "CalendarItemType"
+      },
+      "location": {
+        "uuid": "location_139d2de9e2a0bf",
+        "__typename": "CalendarItemLocation"
+      },
+      "mainCoach": null,
       "assistantCoach": null,
       "__typename": "PublicCalendarItem"
     },

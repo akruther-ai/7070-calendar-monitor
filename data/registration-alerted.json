@@ -1,14 +1,6 @@
 {
   "initialized": true,
   "alerted": {
-    "cal-26a50723eb324af298d61c11d51c": {
-      "notifiedAt": "2026-08-31T23:30:03Z",
-      "registrationOpenedAt": "2026-08-31T23:30:00.000Z",
-      "title": "Middle School Skills",
-      "startDatetime": "2026-09-07T17:30:00.000Z",
-      "issueNumber": 32,
-      "issueClosedAt": "2026-09-02T00:30:01.136Z"
-    },
     "cal-fe07ec3bdce24ef0830a706a1df4": {
       "notifiedAt": "2026-09-01T22:30:03Z",
       "registrationOpenedAt": "2026-09-01T22:30:00.000Z",
@@ -2081,14 +2073,6 @@
     }
   },
   "advanceAlerted": {
-    "cal-26a50723eb324af298d61c11d51c": {
-      "notifiedAt": "2026-08-30T18:00:03Z",
-      "registrationOpenedAt": "2026-08-31T23:30:00.000Z",
-      "title": "Middle School Skills",
-      "startDatetime": "2026-09-07T17:30:00.000Z",
-      "issueNumber": 28,
-      "issueClosedAt": "2026-08-31T23:30:02.244Z"
-    },
     "cal-fe07ec3bdce24ef0830a706a1df4": {
       "notifiedAt": "2026-08-31T16:48:25Z",
       "registrationOpenedAt": "2026-09-01T22:30:00.000Z",

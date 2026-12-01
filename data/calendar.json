@@ -7,7 +7,7 @@
     "startDate": "2026-11-29",
     "endDate": "2026-12-26"
   },
-  "count": 312,
+  "count": 310,
   "items": [
     {
       "uuid": "cal-3ba365e5e9f747aa8ef6d6de26b2",
@@ -6917,12 +6917,12 @@
       "__typename": "PublicCalendarItem"
     },
     {
-      "uuid": "cal-c084b50db0ab46858e90c1c75e05",
+      "uuid": "cal-dde2ac22c5fb46d9a9d68fe2afb7",
       "title": "Shooting Machine",
       "type": "Class",
       "isAllDay": false,
-      "startDatetime": "2026-12-23T12:00:00.000Z",
-      "endDatetime": "2026-12-23T12:30:00.000Z",
+      "startDatetime": "2026-12-23T13:00:00.000Z",
+      "endDatetime": "2026-12-23T13:30:00.000Z",
       "calendarItemType": {
         "uuid": "a0ed7304a452376769ab4c4666cdf828",
         "name": "Shooting Machine Access",
@@ -6942,8 +6942,8 @@
       "title": "Elementary Skills",
       "type": "Class",
       "isAllDay": false,
-      "startDatetime": "2026-12-23T12:00:00.000Z",
-      "endDatetime": "2026-12-23T13:00:00.000Z",
+      "startDatetime": "2026-12-23T13:00:00.000Z",
+      "endDatetime": "2026-12-23T14:00:00.000Z",
       "calendarItemType": {
         "uuid": "45ff8456d12ace7a2329917072409344",
         "name": "Elementary 3rd/4th & 5th/6th Grade",
@@ -6968,106 +6968,12 @@
       "title": "IPT High School Underclassmen",
       "type": "Class",
       "isAllDay": false,
-      "startDatetime": "2026-12-23T12:00:00.000Z",
-      "endDatetime": "2026-12-23T13:00:00.000Z",
+      "startDatetime": "2026-12-23T13:00:00.000Z",
+      "endDatetime": "2026-12-23T14:00:00.000Z",
       "calendarItemType": {
         "uuid": "calitemtype_5065014b3c347fa10a21",
         "name": "I'M-Possible Training, HS Underclassmen",
         "color": "#d0021b",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": {
-        "userUuid": "46451ec20cefbcb427869724171781e6",
-        "firstName": "Kyle",
-        "lastName": "Owens",
-        "__typename": "Profile"
-      },
-      "assistantCoach": null,
-      "__typename": "PublicCalendarItem"
-    },
-    {
-      "uuid": "cal-71024baff2c24c56b0fa156ac838",
-      "title": "Shooting Machine",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-12-23T12:30:00.000Z",
-      "endDatetime": "2026-12-23T13:00:00.000Z",
-      "calendarItemType": {
-        "uuid": "a0ed7304a452376769ab4c4666cdf828",
-        "name": "Shooting Machine Access",
-        "color": "#61BAFC",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": null,
-      "assistantCoach": null,
-      "__typename": "PublicCalendarItem"
-    },
-    {
-      "uuid": "cal-dde2ac22c5fb46d9a9d68fe2afb7",
-      "title": "Shooting Machine",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-12-23T13:00:00.000Z",
-      "endDatetime": "2026-12-23T13:30:00.000Z",
-      "calendarItemType": {
-        "uuid": "a0ed7304a452376769ab4c4666cdf828",
-        "name": "Shooting Machine Access",
-        "color": "#61BAFC",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": null,
-      "assistantCoach": null,
-      "__typename": "PublicCalendarItem"
-    },
-    {
-      "uuid": "cal-0a26e332a17243d39614489f8455",
-      "title": "Middle School Skills",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-12-23T13:00:00.000Z",
-      "endDatetime": "2026-12-23T14:00:00.000Z",
-      "calendarItemType": {
-        "uuid": "b4456f95064b95d92044360a4ece1b35",
-        "name": "Middle School",
-        "color": "#9B00FF",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": {
-        "userUuid": "usr_8d1673989c54e7",
-        "firstName": "Jonathan",
-        "lastName": "Scott",
-        "__typename": "Profile"
-      },
-      "assistantCoach": null,
-      "__typename": "PublicCalendarItem"
-    },
-    {
-      "uuid": "cal-485a128f9db24d619ae81f8914f1",
-      "title": "IPT High School Upperclassmen",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-12-23T13:00:00.000Z",
-      "endDatetime": "2026-12-23T14:00:00.000Z",
-      "calendarItemType": {
-        "uuid": "calitemtype_7a8ffd0d880a9c585521",
-        "name": "I'M-Possible Training, HS Upperclassmen",
-        "color": "#f8e71c",
         "__typename": "CalendarItemType"
       },
       "location": {
@@ -7126,16 +7032,16 @@
       "__typename": "PublicCalendarItem"
     },
     {
-      "uuid": "cal-3a76d8330044457f8e4b882d6b15",
-      "title": "MS/HS Skills",
+      "uuid": "cal-0a26e332a17243d39614489f8455",
+      "title": "Middle School Skills",
       "type": "Class",
       "isAllDay": false,
       "startDatetime": "2026-12-23T14:00:00.000Z",
       "endDatetime": "2026-12-23T15:00:00.000Z",
       "calendarItemType": {
-        "uuid": "60d1145043d821ef20224f3557d76d97",
-        "name": "High School/Middle School Skills",
-        "color": "#00F9FF",
+        "uuid": "b4456f95064b95d92044360a4ece1b35",
+        "name": "Middle School",
+        "color": "#9B00FF",
         "__typename": "CalendarItemType"
       },
       "location": {
@@ -7146,6 +7052,32 @@
         "userUuid": "usr_8d1673989c54e7",
         "firstName": "Jonathan",
         "lastName": "Scott",
+        "__typename": "Profile"
+      },
+      "assistantCoach": null,
+      "__typename": "PublicCalendarItem"
+    },
+    {
+      "uuid": "cal-485a128f9db24d619ae81f8914f1",
+      "title": "IPT High School Upperclassmen",
+      "type": "Class",
+      "isAllDay": false,
+      "startDatetime": "2026-12-23T14:00:00.000Z",
+      "endDatetime": "2026-12-23T15:00:00.000Z",
+      "calendarItemType": {
+        "uuid": "calitemtype_7a8ffd0d880a9c585521",
+        "name": "I'M-Possible Training, HS Upperclassmen",
+        "color": "#f8e71c",
+        "__typename": "CalendarItemType"
+      },
+      "location": {
+        "uuid": "location_139d2de9e2a0bf",
+        "__typename": "CalendarItemLocation"
+      },
+      "mainCoach": {
+        "userUuid": "46451ec20cefbcb427869724171781e6",
+        "firstName": "Kyle",
+        "lastName": "Owens",
         "__typename": "Profile"
       },
       "assistantCoach": null,
@@ -7169,6 +7101,32 @@
         "__typename": "CalendarItemLocation"
       },
       "mainCoach": null,
+      "assistantCoach": null,
+      "__typename": "PublicCalendarItem"
+    },
+    {
+      "uuid": "cal-3a76d8330044457f8e4b882d6b15",
+      "title": "MS/HS Skills",
+      "type": "Class",
+      "isAllDay": false,
+      "startDatetime": "2026-12-23T15:00:00.000Z",
+      "endDatetime": "2026-12-23T16:00:00.000Z",
+      "calendarItemType": {
+        "uuid": "60d1145043d821ef20224f3557d76d97",
+        "name": "High School/Middle School Skills",
+        "color": "#00F9FF",
+        "__typename": "CalendarItemType"
+      },
+      "location": {
+        "uuid": "location_139d2de9e2a0bf",
+        "__typename": "CalendarItemLocation"
+      },
+      "mainCoach": {
+        "userUuid": "usr_8d1673989c54e7",
+        "firstName": "Jonathan",
+        "lastName": "Scott",
+        "__typename": "Profile"
+      },
       "assistantCoach": null,
       "__typename": "PublicCalendarItem"
     },

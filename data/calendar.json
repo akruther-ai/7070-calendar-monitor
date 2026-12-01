@@ -1,13 +1,13 @@
 {
   "source": "https://7070athletics.pushpress.com/landing/calendar?framed=1",
   "timeZone": "America/Denver",
-  "requestedFrom": "2026-11-30",
-  "targetThrough": "2026-12-21",
+  "requestedFrom": "2026-12-01",
+  "targetThrough": "2026-12-22",
   "dateRange": {
     "startDate": "2026-11-29",
     "endDate": "2026-12-26"
   },
-  "count": 310,
+  "count": 314,
   "items": [
     {
       "uuid": "cal-3ba365e5e9f747aa8ef6d6de26b2",
@@ -6216,6 +6216,32 @@
       "__typename": "PublicCalendarItem"
     },
     {
+      "uuid": "cal-bbaed147d6844f13860b01c08aab",
+      "title": "Middle School Post Lab Clinic",
+      "type": "Event",
+      "isAllDay": false,
+      "startDatetime": "2026-12-21T13:00:00.000Z",
+      "endDatetime": "2026-12-21T15:00:00.000Z",
+      "calendarItemType": {
+        "uuid": "cit_00000000000000",
+        "name": "General",
+        "color": "#1A90D8",
+        "__typename": "CalendarItemType"
+      },
+      "location": {
+        "uuid": "location_139d2de9e2a0bf",
+        "__typename": "CalendarItemLocation"
+      },
+      "mainCoach": {
+        "userUuid": "ac130104cee48758d7145556887dac4f",
+        "firstName": "Keion",
+        "lastName": "Mitchem",
+        "__typename": "Profile"
+      },
+      "assistantCoach": null,
+      "__typename": "PublicCalendarItem"
+    },
+    {
       "uuid": "cal-fb037de71eff4e0c9be0c411509c",
       "title": "Shooting Machine",
       "type": "Class",
@@ -6616,6 +6642,32 @@
       "__typename": "PublicCalendarItem"
     },
     {
+      "uuid": "cal-803b7920494a44d8937f82127f26",
+      "title": "Middle School Sharpshooting Clinic",
+      "type": "Event",
+      "isAllDay": false,
+      "startDatetime": "2026-12-22T13:00:00.000Z",
+      "endDatetime": "2026-12-22T15:00:00.000Z",
+      "calendarItemType": {
+        "uuid": "cit_00000000000000",
+        "name": "General",
+        "color": "#1A90D8",
+        "__typename": "CalendarItemType"
+      },
+      "location": {
+        "uuid": "location_139d2de9e2a0bf",
+        "__typename": "CalendarItemLocation"
+      },
+      "mainCoach": {
+        "userUuid": "usr_8d1673989c54e7",
+        "firstName": "Jonathan",
+        "lastName": "Scott",
+        "__typename": "Profile"
+      },
+      "assistantCoach": null,
+      "__typename": "PublicCalendarItem"
+    },
+    {
       "uuid": "cal-1937f176f1a8489fa234d7a06c32",
       "title": "Shooting Machine",
       "type": "Class",
@@ -6913,6 +6965,58 @@
         "__typename": "CalendarItemLocation"
       },
       "mainCoach": null,
+      "assistantCoach": null,
+      "__typename": "PublicCalendarItem"
+    },
+    {
+      "uuid": "cal-8f9c636bfd0d4ec58bc36943c9dc",
+      "title": "Elementary Playmaking Camp",
+      "type": "Event",
+      "isAllDay": false,
+      "startDatetime": "2026-12-23T09:00:00.000Z",
+      "endDatetime": "2026-12-23T11:00:00.000Z",
+      "calendarItemType": {
+        "uuid": "cit_00000000000000",
+        "name": "General",
+        "color": "#1A90D8",
+        "__typename": "CalendarItemType"
+      },
+      "location": {
+        "uuid": "location_139d2de9e2a0bf",
+        "__typename": "CalendarItemLocation"
+      },
+      "mainCoach": {
+        "userUuid": "usr_be13dc6d763d30",
+        "firstName": "Mark",
+        "lastName": "VanderMeer",
+        "__typename": "Profile"
+      },
+      "assistantCoach": null,
+      "__typename": "PublicCalendarItem"
+    },
+    {
+      "uuid": "cal-1b262126efb64fbabdfe1b55f440",
+      "title": "Middle School Playmaking Clinic",
+      "type": "Event",
+      "isAllDay": false,
+      "startDatetime": "2026-12-23T11:00:00.000Z",
+      "endDatetime": "2026-12-23T13:00:00.000Z",
+      "calendarItemType": {
+        "uuid": "cit_00000000000000",
+        "name": "General",
+        "color": "#1A90D8",
+        "__typename": "CalendarItemType"
+      },
+      "location": {
+        "uuid": "location_139d2de9e2a0bf",
+        "__typename": "CalendarItemLocation"
+      },
+      "mainCoach": {
+        "userUuid": "46451ec20cefbcb427869724171781e6",
+        "firstName": "Kyle",
+        "lastName": "Owens",
+        "__typename": "Profile"
+      },
       "assistantCoach": null,
       "__typename": "PublicCalendarItem"
     },

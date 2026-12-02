@@ -1,13 +1,13 @@
 {
   "source": "https://7070athletics.pushpress.com/landing/calendar?framed=1",
   "timeZone": "America/Denver",
-  "requestedFrom": "2026-12-01",
-  "targetThrough": "2026-12-22",
+  "requestedFrom": "2026-12-02",
+  "targetThrough": "2026-12-23",
   "dateRange": {
     "startDate": "2026-11-29",
     "endDate": "2026-12-26"
   },
-  "count": 314,
+  "count": 304,
   "items": [
     {
       "uuid": "cal-3ba365e5e9f747aa8ef6d6de26b2",
@@ -1683,27 +1683,6 @@
       "__typename": "PublicCalendarItem"
     },
     {
-      "uuid": "cal-ac244a062cea436cad105b493510",
-      "title": "Shooting Machine",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-12-04T18:30:00.000Z",
-      "endDatetime": "2026-12-04T19:00:00.000Z",
-      "calendarItemType": {
-        "uuid": "a0ed7304a452376769ab4c4666cdf828",
-        "name": "Shooting Machine Access",
-        "color": "#61BAFC",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": null,
-      "assistantCoach": null,
-      "__typename": "PublicCalendarItem"
-    },
-    {
       "uuid": "cal-3cd2df1c0d9c4b6fad7210e1c7dc",
       "title": "Middle Schools 5v5 Runs",
       "type": "Class",
@@ -1730,27 +1709,6 @@
         "userUuid": "ac130104cee48758d7145556887dac4f",
         "__typename": "Profile"
       },
-      "__typename": "PublicCalendarItem"
-    },
-    {
-      "uuid": "cal-086c59cc35154bc39ce47dab6e31",
-      "title": "Shooting Machine",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-12-04T19:00:00.000Z",
-      "endDatetime": "2026-12-04T19:30:00.000Z",
-      "calendarItemType": {
-        "uuid": "a0ed7304a452376769ab4c4666cdf828",
-        "name": "Shooting Machine Access",
-        "color": "#61BAFC",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": null,
-      "assistantCoach": null,
       "__typename": "PublicCalendarItem"
     },
     {
@@ -3430,27 +3388,6 @@
       "__typename": "PublicCalendarItem"
     },
     {
-      "uuid": "cal-dc6a0650b9e5465681d762eb1f47",
-      "title": "Shooting Machine",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-12-11T16:30:00.000Z",
-      "endDatetime": "2026-12-11T17:00:00.000Z",
-      "calendarItemType": {
-        "uuid": "a0ed7304a452376769ab4c4666cdf828",
-        "name": "Shooting Machine Access",
-        "color": "#61BAFC",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": null,
-      "assistantCoach": null,
-      "__typename": "PublicCalendarItem"
-    },
-    {
       "uuid": "cal-d8ec371b4b1a4463b3154664efcf",
       "title": "Elementary Skills",
       "type": "Class",
@@ -3499,48 +3436,6 @@
         "lastName": "Mitchem",
         "__typename": "Profile"
       },
-      "assistantCoach": null,
-      "__typename": "PublicCalendarItem"
-    },
-    {
-      "uuid": "cal-82b14b0cf0874cfcb36f6478f3d9",
-      "title": "Shooting Machine",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-12-11T17:00:00.000Z",
-      "endDatetime": "2026-12-11T17:30:00.000Z",
-      "calendarItemType": {
-        "uuid": "a0ed7304a452376769ab4c4666cdf828",
-        "name": "Shooting Machine Access",
-        "color": "#61BAFC",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": null,
-      "assistantCoach": null,
-      "__typename": "PublicCalendarItem"
-    },
-    {
-      "uuid": "cal-8255650e34194ffcacd4b205e256",
-      "title": "Shooting Machine",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-12-11T17:30:00.000Z",
-      "endDatetime": "2026-12-11T18:00:00.000Z",
-      "calendarItemType": {
-        "uuid": "a0ed7304a452376769ab4c4666cdf828",
-        "name": "Shooting Machine Access",
-        "color": "#61BAFC",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": null,
       "assistantCoach": null,
       "__typename": "PublicCalendarItem"
     },
@@ -3597,48 +3492,6 @@
       "__typename": "PublicCalendarItem"
     },
     {
-      "uuid": "cal-8d3018ea3fe24e94b9d439989e01",
-      "title": "Shooting Machine",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-12-11T18:00:00.000Z",
-      "endDatetime": "2026-12-11T18:30:00.000Z",
-      "calendarItemType": {
-        "uuid": "a0ed7304a452376769ab4c4666cdf828",
-        "name": "Shooting Machine Access",
-        "color": "#61BAFC",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": null,
-      "assistantCoach": null,
-      "__typename": "PublicCalendarItem"
-    },
-    {
-      "uuid": "cal-7c5f6612850244f2bb04c91a9895",
-      "title": "Shooting Machine",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-12-11T18:30:00.000Z",
-      "endDatetime": "2026-12-11T19:00:00.000Z",
-      "calendarItemType": {
-        "uuid": "a0ed7304a452376769ab4c4666cdf828",
-        "name": "Shooting Machine Access",
-        "color": "#61BAFC",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": null,
-      "assistantCoach": null,
-      "__typename": "PublicCalendarItem"
-    },
-    {
       "uuid": "cal-ca574be25bf449a1b5f8b876742a",
       "title": "Middle Schools 5v5 Runs",
       "type": "Class",
@@ -3665,27 +3518,6 @@
         "userUuid": "usr_b49522e9eaabd72bf2408f3ce785cdbb",
         "__typename": "Profile"
       },
-      "__typename": "PublicCalendarItem"
-    },
-    {
-      "uuid": "cal-63a27c2dc5574a6db4680412edc8",
-      "title": "Shooting Machine",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-12-11T19:00:00.000Z",
-      "endDatetime": "2026-12-11T19:30:00.000Z",
-      "calendarItemType": {
-        "uuid": "a0ed7304a452376769ab4c4666cdf828",
-        "name": "Shooting Machine Access",
-        "color": "#61BAFC",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": null,
-      "assistantCoach": null,
       "__typename": "PublicCalendarItem"
     },
     {
@@ -5696,27 +5528,6 @@
       "__typename": "PublicCalendarItem"
     },
     {
-      "uuid": "cal-8f3cc6f076f342228f6d63fa055c",
-      "title": "Shooting Machine",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-12-18T18:30:00.000Z",
-      "endDatetime": "2026-12-18T19:00:00.000Z",
-      "calendarItemType": {
-        "uuid": "a0ed7304a452376769ab4c4666cdf828",
-        "name": "Shooting Machine Access",
-        "color": "#61BAFC",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": null,
-      "assistantCoach": null,
-      "__typename": "PublicCalendarItem"
-    },
-    {
       "uuid": "cal-8136b068b75c45dba8c9fa078ce5",
       "title": "Middle Schools 5v5 Runs",
       "type": "Class",
@@ -5743,27 +5554,6 @@
         "userUuid": "ac130104cee48758d7145556887dac4f",
         "__typename": "Profile"
       },
-      "__typename": "PublicCalendarItem"
-    },
-    {
-      "uuid": "cal-881542d05389468cb355f40c7a78",
-      "title": "Shooting Machine",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-12-18T19:00:00.000Z",
-      "endDatetime": "2026-12-18T19:30:00.000Z",
-      "calendarItemType": {
-        "uuid": "a0ed7304a452376769ab4c4666cdf828",
-        "name": "Shooting Machine Access",
-        "color": "#61BAFC",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": null,
-      "assistantCoach": null,
       "__typename": "PublicCalendarItem"
     },
     {

@@ -1,46 +1,6 @@
 {
   "initialized": true,
   "alerted": {
-    "cal-b55faedc47604a0086d8795f9d95": {
-      "notifiedAt": "2026-09-03T22:30:03Z",
-      "registrationOpenedAt": "2026-09-03T22:30:00.000Z",
-      "title": "Middle School Skills",
-      "startDatetime": "2026-09-10T16:30:00.000Z",
-      "issueNumber": 42,
-      "issueClosedAt": "2026-09-04T23:03:29.647Z"
-    },
-    "cal-2415741940214511aa14e943082b": {
-      "notifiedAt": "2026-09-03T22:30:03Z",
-      "registrationOpenedAt": "2026-09-03T22:30:00.000Z",
-      "title": "Middle School Skills ",
-      "startDatetime": "2026-09-10T16:30:00.000Z",
-      "issueNumber": 42,
-      "issueClosedAt": "2026-09-04T23:03:29.647Z"
-    },
-    "cal-86206972a4c046d6a68996834d9a": {
-      "notifiedAt": "2026-09-03T23:30:01Z",
-      "registrationOpenedAt": "2026-09-03T23:30:00.000Z",
-      "title": "Middle School Skills",
-      "startDatetime": "2026-09-10T17:30:00.000Z",
-      "issueNumber": 43,
-      "issueClosedAt": "2026-09-05T00:30:02.128Z"
-    },
-    "cal-b9ec66335c3b44919529ac78308c": {
-      "notifiedAt": "2026-09-04T00:30:02Z",
-      "registrationOpenedAt": "2026-09-04T00:30:00.000Z",
-      "title": "Shot Doctor - Middle School (Grades 7-8)",
-      "startDatetime": "2026-09-10T18:30:00.000Z",
-      "issueNumber": 44,
-      "issueClosedAt": "2026-09-05T00:30:02.128Z"
-    },
-    "cal-a9813e140106423f9244ee1565fd": {
-      "notifiedAt": "2026-09-04T00:30:02Z",
-      "registrationOpenedAt": "2026-09-04T00:30:00.000Z",
-      "title": "Upper Middle School Skills ",
-      "startDatetime": "2026-09-10T18:30:00.000Z",
-      "issueNumber": 44,
-      "issueClosedAt": "2026-09-05T00:30:02.128Z"
-    },
     "cal-2caa37f3d86b41089fde1f0237b1": {
       "notifiedAt": "2026-09-05T00:30:04Z",
       "registrationOpenedAt": "2026-09-05T00:30:00.000Z",
@@ -2054,49 +2014,37 @@
       "title": "MS/HS Skills",
       "startDatetime": "2026-12-08T19:30:00.000Z",
       "issueNumber": 347
+    },
+    "cal-e5402601a257400e842f8c005c1a": {
+      "notifiedAt": "2026-12-03T01:07:56Z",
+      "registrationOpenedAt": "2026-12-02T23:30:00.000Z",
+      "title": "Middle School Skills",
+      "startDatetime": "2026-12-09T16:30:00.000Z",
+      "issueNumber": 349
+    },
+    "cal-9fd1d13e7a8c463eb17d311b25f3": {
+      "notifiedAt": "2026-12-03T01:07:57Z",
+      "registrationOpenedAt": "2026-12-03T00:30:00.000Z",
+      "title": "Middle School Skills",
+      "startDatetime": "2026-12-09T17:30:00.000Z",
+      "issueNumber": 350
+    },
+    "cal-2fb478835b884adf80f7ed7020e4": {
+      "notifiedAt": "2026-12-03T01:30:06Z",
+      "registrationOpenedAt": "2026-12-03T01:30:00.000Z",
+      "title": "MS/HS Skills",
+      "startDatetime": "2026-12-09T18:30:00.000Z",
+      "issueNumber": 351
+    },
+    "cal-df175d26952c40ff8999d971ebd7": {
+      "notifiedAt": "2026-12-03T02:30:05Z",
+      "registrationOpenedAt": "2026-12-03T02:30:00.000Z",
+      "title": "IPT Middle School",
+      "startDatetime": "2026-12-09T19:30:00.000Z",
+      "issueNumber": 352
     }
   },
   "advanceAlerted": {
-    "cal-b55faedc47604a0086d8795f9d95": {
-      "notifiedAt": "2026-09-02T21:02:35Z",
-      "registrationOpenedAt": "2026-09-03T22:30:00.000Z",
-      "title": "Middle School Skills",
-      "startDatetime": "2026-09-10T16:30:00.000Z",
-      "issueNumber": 37,
-      "issueClosedAt": "2026-09-04T00:30:01.134Z"
-    },
-    "cal-2415741940214511aa14e943082b": {
-      "notifiedAt": "2026-09-02T21:02:35Z",
-      "registrationOpenedAt": "2026-09-03T22:30:00.000Z",
-      "title": "Middle School Skills ",
-      "startDatetime": "2026-09-10T16:30:00.000Z",
-      "issueNumber": 37,
-      "issueClosedAt": "2026-09-04T00:30:01.134Z"
-    },
-    "cal-86206972a4c046d6a68996834d9a": {
-      "notifiedAt": "2026-09-02T21:02:35Z",
-      "registrationOpenedAt": "2026-09-03T23:30:00.000Z",
-      "title": "Middle School Skills",
-      "startDatetime": "2026-09-10T17:30:00.000Z",
-      "issueNumber": 37,
-      "issueClosedAt": "2026-09-04T00:30:01.134Z"
-    },
-    "cal-b9ec66335c3b44919529ac78308c": {
-      "notifiedAt": "2026-09-02T21:02:35Z",
-      "registrationOpenedAt": "2026-09-04T00:30:00.000Z",
-      "title": "Shot Doctor - Middle School (Grades 7-8)",
-      "startDatetime": "2026-09-10T18:30:00.000Z",
-      "issueNumber": 37,
-      "issueClosedAt": "2026-09-04T00:30:01.134Z"
-    },
-    "cal-a9813e140106423f9244ee1565fd": {
-      "notifiedAt": "2026-09-02T21:02:35Z",
-      "registrationOpenedAt": "2026-09-04T00:30:00.000Z",
-      "title": "Upper Middle School Skills ",
-      "startDatetime": "2026-09-10T18:30:00.000Z",
-      "issueNumber": 37,
-      "issueClosedAt": "2026-09-04T00:30:01.134Z"
-    },
     "cal-2caa37f3d86b41089fde1f0237b1": {
       "notifiedAt": "2026-09-03T21:00:55Z",
       "registrationOpenedAt": "2026-09-05T00:30:00.000Z",
@@ -4111,28 +4059,60 @@
       "registrationOpenedAt": "2026-12-02T23:30:00.000Z",
       "title": "Middle School Skills",
       "startDatetime": "2026-12-09T16:30:00.000Z",
-      "issueNumber": 345
+      "issueNumber": 345,
+      "issueClosedAt": "2026-12-03T02:30:01.054Z"
     },
     "cal-9fd1d13e7a8c463eb17d311b25f3": {
       "notifiedAt": "2026-12-02T02:46:40Z",
       "registrationOpenedAt": "2026-12-03T00:30:00.000Z",
       "title": "Middle School Skills",
       "startDatetime": "2026-12-09T17:30:00.000Z",
-      "issueNumber": 345
+      "issueNumber": 345,
+      "issueClosedAt": "2026-12-03T02:30:01.054Z"
     },
     "cal-2fb478835b884adf80f7ed7020e4": {
       "notifiedAt": "2026-12-02T02:46:40Z",
       "registrationOpenedAt": "2026-12-03T01:30:00.000Z",
       "title": "MS/HS Skills",
       "startDatetime": "2026-12-09T18:30:00.000Z",
-      "issueNumber": 345
+      "issueNumber": 345,
+      "issueClosedAt": "2026-12-03T02:30:01.054Z"
     },
     "cal-df175d26952c40ff8999d971ebd7": {
       "notifiedAt": "2026-12-02T02:46:40Z",
       "registrationOpenedAt": "2026-12-03T02:30:00.000Z",
       "title": "IPT Middle School",
       "startDatetime": "2026-12-09T19:30:00.000Z",
-      "issueNumber": 345
+      "issueNumber": 345,
+      "issueClosedAt": "2026-12-03T02:30:01.054Z"
+    },
+    "cal-faf6b19a67af4848aeae565316f3": {
+      "notifiedAt": "2026-12-03T01:07:54Z",
+      "registrationOpenedAt": "2026-12-03T23:30:00.000Z",
+      "title": "Middle School Skills",
+      "startDatetime": "2026-12-10T16:30:00.000Z",
+      "issueNumber": 348
+    },
+    "cal-d225b477f0ea4a5f97fb15381610": {
+      "notifiedAt": "2026-12-03T01:07:54Z",
+      "registrationOpenedAt": "2026-12-04T00:30:00.000Z",
+      "title": "Middle School Skills",
+      "startDatetime": "2026-12-10T17:30:00.000Z",
+      "issueNumber": 348
+    },
+    "cal-a841851e5ea74192b74844a5eb12": {
+      "notifiedAt": "2026-12-03T01:07:54Z",
+      "registrationOpenedAt": "2026-12-04T01:30:00.000Z",
+      "title": "MS/HS Skills",
+      "startDatetime": "2026-12-10T18:30:00.000Z",
+      "issueNumber": 348
+    },
+    "cal-544ee0748d6a41c98bb189b98585": {
+      "notifiedAt": "2026-12-03T01:07:54Z",
+      "registrationOpenedAt": "2026-12-04T02:30:00.000Z",
+      "title": "Shot Doctor - Middle School (+HS)",
+      "startDatetime": "2026-12-10T19:30:00.000Z",
+      "issueNumber": 348
     }
   }
 }

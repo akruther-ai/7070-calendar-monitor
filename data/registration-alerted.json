@@ -4140,6 +4140,20 @@
       "title": "Middle Schools 5v5 Runs",
       "startDatetime": "2026-12-11T18:30:00.000Z",
       "issueNumber": 353
+    },
+    "cal-23c0349281884109b13ff761fd9b": {
+      "notifiedAt": "2026-12-04T13:41:20Z",
+      "registrationOpenedAt": "2026-12-05T18:00:00.000Z",
+      "title": "MS/HS Skills",
+      "startDatetime": "2026-12-12T11:00:00.000Z",
+      "issueNumber": 358
+    },
+    "cal-b4ce2f5aa5994f019986ab456ebc": {
+      "notifiedAt": "2026-12-04T13:41:20Z",
+      "registrationOpenedAt": "2026-12-05T20:00:00.000Z",
+      "title": "Shot Doctor - Middle School (+HS)",
+      "startDatetime": "2026-12-12T13:00:00.000Z",
+      "issueNumber": 358
     }
   }
 }

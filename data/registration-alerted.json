@@ -2043,6 +2043,20 @@
       "title": "Middle School Skills",
       "startDatetime": "2026-12-11T16:30:00.000Z",
       "issueNumber": 359
+    },
+    "cal-b9dde51a621849f9a9f5d4b8eac2": {
+      "notifiedAt": "2026-12-05T00:30:06Z",
+      "registrationOpenedAt": "2026-12-05T00:30:00.000Z",
+      "title": "MS/HS Skills",
+      "startDatetime": "2026-12-11T17:30:00.000Z",
+      "issueNumber": 360
+    },
+    "cal-ca574be25bf449a1b5f8b876742a": {
+      "notifiedAt": "2026-12-05T01:30:04Z",
+      "registrationOpenedAt": "2026-12-05T01:30:00.000Z",
+      "title": "Middle Schools 5v5 Runs",
+      "startDatetime": "2026-12-11T18:30:00.000Z",
+      "issueNumber": 361
     }
   },
   "advanceAlerted": {
@@ -4084,21 +4098,24 @@
       "registrationOpenedAt": "2026-12-04T23:30:00.000Z",
       "title": "Middle School Skills",
       "startDatetime": "2026-12-11T16:30:00.000Z",
-      "issueNumber": 353
+      "issueNumber": 353,
+      "issueClosedAt": "2026-12-05T01:30:01.112Z"
     },
     "cal-b9dde51a621849f9a9f5d4b8eac2": {
       "notifiedAt": "2026-12-04T01:58:17Z",
       "registrationOpenedAt": "2026-12-05T00:30:00.000Z",
       "title": "MS/HS Skills",
       "startDatetime": "2026-12-11T17:30:00.000Z",
-      "issueNumber": 353
+      "issueNumber": 353,
+      "issueClosedAt": "2026-12-05T01:30:01.112Z"
     },
     "cal-ca574be25bf449a1b5f8b876742a": {
       "notifiedAt": "2026-12-04T01:58:17Z",
       "registrationOpenedAt": "2026-12-05T01:30:00.000Z",
       "title": "Middle Schools 5v5 Runs",
       "startDatetime": "2026-12-11T18:30:00.000Z",
-      "issueNumber": 353
+      "issueNumber": 353,
+      "issueClosedAt": "2026-12-05T01:30:01.112Z"
     },
     "cal-23c0349281884109b13ff761fd9b": {
       "notifiedAt": "2026-12-04T13:41:20Z",

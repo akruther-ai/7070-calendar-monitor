@@ -54,9 +54,9 @@
         "__typename": "CalendarItemLocation"
       },
       "mainCoach": {
-        "userUuid": "usr_8d1673989c54e7",
-        "firstName": "Jonathan",
-        "lastName": "Scott",
+        "userUuid": "usr_be13dc6d763d30",
+        "firstName": "Mark",
+        "lastName": "VanderMeer",
         "__typename": "Profile"
       },
       "assistantCoach": null,

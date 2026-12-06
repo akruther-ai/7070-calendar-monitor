@@ -2030,14 +2030,16 @@
       "registrationOpenedAt": "2026-12-04T23:30:00.000Z",
       "title": "Middle School Skills",
       "startDatetime": "2026-12-11T16:30:00.000Z",
-      "issueNumber": 359
+      "issueNumber": 359,
+      "issueClosedAt": "2026-12-06T01:12:50.080Z"
     },
     "cal-b9dde51a621849f9a9f5d4b8eac2": {
       "notifiedAt": "2026-12-05T00:30:06Z",
       "registrationOpenedAt": "2026-12-05T00:30:00.000Z",
       "title": "MS/HS Skills",
       "startDatetime": "2026-12-11T17:30:00.000Z",
-      "issueNumber": 360
+      "issueNumber": 360,
+      "issueClosedAt": "2026-12-06T01:12:50.080Z"
     },
     "cal-ca574be25bf449a1b5f8b876742a": {
       "notifiedAt": "2026-12-05T01:30:04Z",

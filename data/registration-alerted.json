@@ -1,22 +1,6 @@
 {
   "initialized": true,
   "alerted": {
-    "cal-d702f4d56fbb4faa80cd2a88d7d1": {
-      "notifiedAt": "2026-09-12T00:30:03Z",
-      "registrationOpenedAt": "2026-09-12T00:30:00.000Z",
-      "title": "Middle School Skills",
-      "startDatetime": "2026-09-18T18:30:00.000Z",
-      "issueNumber": 71,
-      "issueClosedAt": "2026-09-13T00:30:55.137Z"
-    },
-    "cal-64e762e61c08404b97be3d09aa35": {
-      "notifiedAt": "2026-09-12T01:30:02Z",
-      "registrationOpenedAt": "2026-09-12T01:30:00.000Z",
-      "title": "Middle Schools 5v5 Runs",
-      "startDatetime": "2026-09-18T19:30:00.000Z",
-      "issueNumber": 72,
-      "issueClosedAt": "2026-09-13T01:31:31.736Z"
-    },
     "cal-5aac72d29716470f9a79c2d4044c": {
       "notifiedAt": "2026-09-12T16:00:03Z",
       "registrationOpenedAt": "2026-09-12T16:00:00.000Z",
@@ -2030,14 +2014,16 @@
       "registrationOpenedAt": "2026-12-09T23:30:00.000Z",
       "title": "Middle School Skills",
       "startDatetime": "2026-12-16T16:30:00.000Z",
-      "issueNumber": 378
+      "issueNumber": 378,
+      "issueClosedAt": "2026-12-11T00:30:01.122Z"
     },
     "cal-ad5fd12f8812485d8290e0f8999c": {
       "notifiedAt": "2026-12-10T00:30:04Z",
       "registrationOpenedAt": "2026-12-10T00:30:00.000Z",
       "title": "Middle School Skills",
       "startDatetime": "2026-12-16T17:30:00.000Z",
-      "issueNumber": 379
+      "issueNumber": 379,
+      "issueClosedAt": "2026-12-11T01:30:01.104Z"
     },
     "cal-d7f9f91014b64f67b1435f4cd91d": {
       "notifiedAt": "2026-12-10T01:30:05Z",
@@ -2052,25 +2038,30 @@
       "title": "IPT Middle School",
       "startDatetime": "2026-12-16T19:30:00.000Z",
       "issueNumber": 381
+    },
+    "cal-3646da83277d41689cf72758b1d5": {
+      "notifiedAt": "2026-12-10T23:30:06Z",
+      "registrationOpenedAt": "2026-12-10T23:30:00.000Z",
+      "title": "Middle School Skills",
+      "startDatetime": "2026-12-17T16:30:00.000Z",
+      "issueNumber": 383
+    },
+    "cal-e71eabd8e29046009fe07dfb1258": {
+      "notifiedAt": "2026-12-11T00:30:04Z",
+      "registrationOpenedAt": "2026-12-11T00:30:00.000Z",
+      "title": "Middle School Skills",
+      "startDatetime": "2026-12-17T17:30:00.000Z",
+      "issueNumber": 384
+    },
+    "cal-b78a2cc59d10405f8140628c3544": {
+      "notifiedAt": "2026-12-11T01:30:04Z",
+      "registrationOpenedAt": "2026-12-11T01:30:00.000Z",
+      "title": "MS/HS Skills",
+      "startDatetime": "2026-12-17T18:30:00.000Z",
+      "issueNumber": 385
     }
   },
   "advanceAlerted": {
-    "cal-d702f4d56fbb4faa80cd2a88d7d1": {
-      "notifiedAt": "2026-09-10T21:13:47Z",
-      "registrationOpenedAt": "2026-09-12T00:30:00.000Z",
-      "title": "Middle School Skills",
-      "startDatetime": "2026-09-18T18:30:00.000Z",
-      "issueNumber": 66,
-      "issueClosedAt": "2026-09-12T01:30:01.103Z"
-    },
-    "cal-64e762e61c08404b97be3d09aa35": {
-      "notifiedAt": "2026-09-10T21:13:47Z",
-      "registrationOpenedAt": "2026-09-12T01:30:00.000Z",
-      "title": "Middle Schools 5v5 Runs",
-      "startDatetime": "2026-09-18T19:30:00.000Z",
-      "issueNumber": 66,
-      "issueClosedAt": "2026-09-12T01:30:01.103Z"
-    },
     "cal-5aac72d29716470f9a79c2d4044c": {
       "notifiedAt": "2026-09-11T10:18:09Z",
       "registrationOpenedAt": "2026-09-12T16:00:00.000Z",
@@ -4131,6 +4122,27 @@
       "title": "Shot Doctor - Middle School (+HS)",
       "startDatetime": "2026-12-17T19:30:00.000Z",
       "issueNumber": 377
+    },
+    "cal-e29decb3907744ee8acf87828b43": {
+      "notifiedAt": "2026-12-10T21:08:27Z",
+      "registrationOpenedAt": "2026-12-11T23:30:00.000Z",
+      "title": "Middle School Skills",
+      "startDatetime": "2026-12-18T16:30:00.000Z",
+      "issueNumber": 382
+    },
+    "cal-59fa266443cf45a09b4fdbaa7b47": {
+      "notifiedAt": "2026-12-10T21:08:27Z",
+      "registrationOpenedAt": "2026-12-12T00:30:00.000Z",
+      "title": "MS/HS Skills",
+      "startDatetime": "2026-12-18T17:30:00.000Z",
+      "issueNumber": 382
+    },
+    "cal-8136b068b75c45dba8c9fa078ce5": {
+      "notifiedAt": "2026-12-10T21:08:27Z",
+      "registrationOpenedAt": "2026-12-12T01:30:00.000Z",
+      "title": "Middle Schools 5v5 Runs",
+      "startDatetime": "2026-12-18T18:30:00.000Z",
+      "issueNumber": 382
     }
   }
 }

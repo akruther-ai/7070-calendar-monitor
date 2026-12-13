@@ -2062,7 +2062,8 @@
       "registrationOpenedAt": "2026-12-12T18:00:00.000Z",
       "title": "MS/HS Skills",
       "startDatetime": "2026-12-19T11:00:00.000Z",
-      "issueNumber": 392
+      "issueNumber": 392,
+      "issueClosedAt": "2026-12-13T20:00:01.124Z"
     },
     "cal-f2fd8d0dbcdd47e2b280bae8504e": {
       "notifiedAt": "2026-12-12T20:00:05Z",
@@ -2070,6 +2071,20 @@
       "title": "Shot Doctor - Middle School (+HS)",
       "startDatetime": "2026-12-19T13:00:00.000Z",
       "issueNumber": 393
+    },
+    "cal-4dfbe05489bc448dbe880db939ed": {
+      "notifiedAt": "2026-12-13T19:00:05Z",
+      "registrationOpenedAt": "2026-12-13T19:00:00.000Z",
+      "title": "IPT Middle School",
+      "startDatetime": "2026-12-20T12:00:00.000Z",
+      "issueNumber": 395
+    },
+    "cal-cf1a7e38e399410dbc03df63d06e": {
+      "notifiedAt": "2026-12-13T20:00:04Z",
+      "registrationOpenedAt": "2026-12-13T20:00:00.000Z",
+      "title": "MS/HS Skills",
+      "startDatetime": "2026-12-20T13:00:00.000Z",
+      "issueNumber": 396
     }
   },
   "advanceAlerted": {
@@ -4143,14 +4158,51 @@
       "registrationOpenedAt": "2026-12-13T19:00:00.000Z",
       "title": "IPT Middle School",
       "startDatetime": "2026-12-20T12:00:00.000Z",
-      "issueNumber": 391
+      "issueNumber": 391,
+      "issueClosedAt": "2026-12-13T20:00:01.124Z"
     },
     "cal-cf1a7e38e399410dbc03df63d06e": {
       "notifiedAt": "2026-12-12T19:21:12Z",
       "registrationOpenedAt": "2026-12-13T20:00:00.000Z",
       "title": "MS/HS Skills",
       "startDatetime": "2026-12-20T13:00:00.000Z",
-      "issueNumber": 391
+      "issueNumber": 391,
+      "issueClosedAt": "2026-12-13T20:00:01.124Z"
+    },
+    "cal-bbaed147d6844f13860b01c08aab": {
+      "notifiedAt": "2026-12-13T18:32:29Z",
+      "registrationOpenedAt": "2026-12-14T20:00:00.000Z",
+      "title": "Middle School Post Lab Clinic",
+      "startDatetime": "2026-12-21T13:00:00.000Z",
+      "issueNumber": 394
+    },
+    "cal-c6d8fb6b7c8843d49968e749bd22": {
+      "notifiedAt": "2026-12-13T18:32:29Z",
+      "registrationOpenedAt": "2026-12-14T23:30:00.000Z",
+      "title": "Middle School Skills",
+      "startDatetime": "2026-12-21T16:30:00.000Z",
+      "issueNumber": 394
+    },
+    "cal-8aa8fd265ec549258bd3b596a44c": {
+      "notifiedAt": "2026-12-13T18:32:29Z",
+      "registrationOpenedAt": "2026-12-15T00:30:00.000Z",
+      "title": "Middle School Skills",
+      "startDatetime": "2026-12-21T17:30:00.000Z",
+      "issueNumber": 394
+    },
+    "cal-ec78eb405dea4d6ba787a8cfa4d3": {
+      "notifiedAt": "2026-12-13T18:32:29Z",
+      "registrationOpenedAt": "2026-12-15T01:30:00.000Z",
+      "title": "MS/HS Skills",
+      "startDatetime": "2026-12-21T18:30:00.000Z",
+      "issueNumber": 394
+    },
+    "cal-9a6bce196851481799f021b077a3": {
+      "notifiedAt": "2026-12-13T18:32:29Z",
+      "registrationOpenedAt": "2026-12-15T02:30:00.000Z",
+      "title": "IPT Middle School",
+      "startDatetime": "2026-12-21T19:30:00.000Z",
+      "issueNumber": 394
     }
   }
 }

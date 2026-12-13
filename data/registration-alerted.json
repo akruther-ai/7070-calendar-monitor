@@ -2038,21 +2038,24 @@
       "registrationOpenedAt": "2026-12-11T23:30:00.000Z",
       "title": "Middle School Skills",
       "startDatetime": "2026-12-18T16:30:00.000Z",
-      "issueNumber": 388
+      "issueNumber": 388,
+      "issueClosedAt": "2026-12-13T08:01:26.113Z"
     },
     "cal-59fa266443cf45a09b4fdbaa7b47": {
       "notifiedAt": "2026-12-12T03:56:10Z",
       "registrationOpenedAt": "2026-12-12T00:30:00.000Z",
       "title": "MS/HS Skills",
       "startDatetime": "2026-12-18T17:30:00.000Z",
-      "issueNumber": 389
+      "issueNumber": 389,
+      "issueClosedAt": "2026-12-13T08:01:26.113Z"
     },
     "cal-8136b068b75c45dba8c9fa078ce5": {
       "notifiedAt": "2026-12-12T03:56:11Z",
       "registrationOpenedAt": "2026-12-12T01:30:00.000Z",
       "title": "Middle Schools 5v5 Runs",
       "startDatetime": "2026-12-18T18:30:00.000Z",
-      "issueNumber": 390
+      "issueNumber": 390,
+      "issueClosedAt": "2026-12-13T08:01:26.113Z"
     },
     "cal-e4524d8dcc2046388613376c020a": {
       "notifiedAt": "2026-12-12T19:21:13Z",

@@ -2078,7 +2078,8 @@
       "registrationOpenedAt": "2026-12-13T19:00:00.000Z",
       "title": "IPT Middle School",
       "startDatetime": "2026-12-20T12:00:00.000Z",
-      "issueNumber": 395
+      "issueNumber": 395,
+      "issueClosedAt": "2026-12-14T20:00:02.571Z"
     },
     "cal-cf1a7e38e399410dbc03df63d06e": {
       "notifiedAt": "2026-12-13T20:00:04Z",
@@ -2086,6 +2087,13 @@
       "title": "MS/HS Skills",
       "startDatetime": "2026-12-20T13:00:00.000Z",
       "issueNumber": 396
+    },
+    "cal-bbaed147d6844f13860b01c08aab": {
+      "notifiedAt": "2026-12-14T20:00:08Z",
+      "registrationOpenedAt": "2026-12-14T20:00:00.000Z",
+      "title": "Middle School Post Lab Clinic",
+      "startDatetime": "2026-12-21T13:00:00.000Z",
+      "issueNumber": 398
     }
   },
   "advanceAlerted": {
@@ -4204,6 +4212,34 @@
       "title": "IPT Middle School",
       "startDatetime": "2026-12-21T19:30:00.000Z",
       "issueNumber": 394
+    },
+    "cal-803b7920494a44d8937f82127f26": {
+      "notifiedAt": "2026-12-14T16:15:35Z",
+      "registrationOpenedAt": "2026-12-15T20:00:00.000Z",
+      "title": "Middle School Sharpshooting Clinic",
+      "startDatetime": "2026-12-22T13:00:00.000Z",
+      "issueNumber": 397
+    },
+    "cal-b95409b933a14554bba569191115": {
+      "notifiedAt": "2026-12-14T16:15:35Z",
+      "registrationOpenedAt": "2026-12-15T23:30:00.000Z",
+      "title": "Middle School Skills",
+      "startDatetime": "2026-12-22T16:30:00.000Z",
+      "issueNumber": 397
+    },
+    "cal-00201e6c72944d02bdb09801084e": {
+      "notifiedAt": "2026-12-14T16:15:35Z",
+      "registrationOpenedAt": "2026-12-16T00:30:00.000Z",
+      "title": "Middle School Skills",
+      "startDatetime": "2026-12-22T17:30:00.000Z",
+      "issueNumber": 397
+    },
+    "cal-2bbf2ce59da44e80a3be7b96c05a": {
+      "notifiedAt": "2026-12-14T16:15:35Z",
+      "registrationOpenedAt": "2026-12-16T01:30:00.000Z",
+      "title": "MS/HS Skills",
+      "startDatetime": "2026-12-22T18:30:00.000Z",
+      "issueNumber": 397
     }
   }
 }

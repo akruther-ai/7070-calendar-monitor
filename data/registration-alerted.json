@@ -4210,6 +4210,27 @@
       "title": "MS/HS Skills",
       "startDatetime": "2026-12-22T18:30:00.000Z",
       "issueNumber": 397
+    },
+    "cal-1b262126efb64fbabdfe1b55f440": {
+      "notifiedAt": "2026-12-15T13:45:30Z",
+      "registrationOpenedAt": "2026-12-16T18:00:00.000Z",
+      "title": "Middle School Playmaking Clinic",
+      "startDatetime": "2026-12-23T11:00:00.000Z",
+      "issueNumber": 403
+    },
+    "cal-0a26e332a17243d39614489f8455": {
+      "notifiedAt": "2026-12-15T13:45:30Z",
+      "registrationOpenedAt": "2026-12-16T21:00:00.000Z",
+      "title": "Middle School Skills",
+      "startDatetime": "2026-12-23T14:00:00.000Z",
+      "issueNumber": 403
+    },
+    "cal-3a76d8330044457f8e4b882d6b15": {
+      "notifiedAt": "2026-12-15T13:45:30Z",
+      "registrationOpenedAt": "2026-12-16T22:00:00.000Z",
+      "title": "MS/HS Skills",
+      "startDatetime": "2026-12-23T15:00:00.000Z",
+      "issueNumber": 403
     }
   }
 }

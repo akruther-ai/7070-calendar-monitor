@@ -2062,7 +2062,8 @@
       "registrationOpenedAt": "2026-12-16T18:00:00.000Z",
       "title": "Middle School Playmaking Clinic",
       "startDatetime": "2026-12-23T11:00:00.000Z",
-      "issueNumber": 408
+      "issueNumber": 408,
+      "issueClosedAt": "2026-12-17T19:59:15.970Z"
     },
     "cal-0a26e332a17243d39614489f8455": {
       "notifiedAt": "2026-12-16T21:00:07Z",

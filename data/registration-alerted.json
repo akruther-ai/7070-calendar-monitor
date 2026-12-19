@@ -1,14 +1,6 @@
 {
   "initialized": true,
   "alerted": {
-    "cal-5945e9b53ce549a78b94235a17f8": {
-      "notifiedAt": "2026-09-20T19:00:02Z",
-      "registrationOpenedAt": "2026-09-20T19:00:00.000Z",
-      "title": "Middle School Skills ",
-      "startDatetime": "2026-09-27T13:00:00.000Z",
-      "issueNumber": 101,
-      "issueClosedAt": "2026-09-21T19:15:09.471Z"
-    },
     "cal-a7fa45f5d4ad42a0a7b589742829": {
       "notifiedAt": "2026-09-22T22:30:04Z",
       "registrationOpenedAt": "2026-09-22T22:30:00.000Z",
@@ -2039,17 +2031,23 @@
       "title": "MS/HS Skills",
       "startDatetime": "2026-12-26T11:00:00.000Z",
       "issueNumber": 414
+    },
+    "cal-7da81bb5039642ca88a7fbf1060d": {
+      "notifiedAt": "2026-12-19T19:00:05Z",
+      "registrationOpenedAt": "2026-12-19T19:00:00.000Z",
+      "title": "IPT Middle School",
+      "startDatetime": "2026-12-26T12:00:00.000Z",
+      "issueNumber": 415
+    },
+    "cal-bbbfc6dc4c054bf7bd97ec935983": {
+      "notifiedAt": "2026-12-19T20:00:04Z",
+      "registrationOpenedAt": "2026-12-19T20:00:00.000Z",
+      "title": "Shot Doctor - Middle School (+HS)",
+      "startDatetime": "2026-12-26T13:00:00.000Z",
+      "issueNumber": 416
     }
   },
   "advanceAlerted": {
-    "cal-5945e9b53ce549a78b94235a17f8": {
-      "notifiedAt": "2026-09-19T15:31:44Z",
-      "registrationOpenedAt": "2026-09-20T19:00:00.000Z",
-      "title": "Middle School Skills ",
-      "startDatetime": "2026-09-27T13:00:00.000Z",
-      "issueNumber": 96,
-      "issueClosedAt": "2026-09-20T19:00:01.080Z"
-    },
     "cal-a7fa45f5d4ad42a0a7b589742829": {
       "notifiedAt": "2026-09-21T16:32:00Z",
       "registrationOpenedAt": "2026-09-22T22:30:00.000Z",
@@ -4072,21 +4070,24 @@
       "registrationOpenedAt": "2026-12-19T18:00:00.000Z",
       "title": "MS/HS Skills",
       "startDatetime": "2026-12-26T11:00:00.000Z",
-      "issueNumber": 411
+      "issueNumber": 411,
+      "issueClosedAt": "2026-12-19T20:00:01.094Z"
     },
     "cal-7da81bb5039642ca88a7fbf1060d": {
       "notifiedAt": "2026-12-18T15:26:07Z",
       "registrationOpenedAt": "2026-12-19T19:00:00.000Z",
       "title": "IPT Middle School",
       "startDatetime": "2026-12-26T12:00:00.000Z",
-      "issueNumber": 411
+      "issueNumber": 411,
+      "issueClosedAt": "2026-12-19T20:00:01.094Z"
     },
     "cal-bbbfc6dc4c054bf7bd97ec935983": {
       "notifiedAt": "2026-12-18T15:26:07Z",
       "registrationOpenedAt": "2026-12-19T20:00:00.000Z",
       "title": "Shot Doctor - Middle School (+HS)",
       "startDatetime": "2026-12-26T13:00:00.000Z",
-      "issueNumber": 411
+      "issueNumber": 411,
+      "issueClosedAt": "2026-12-19T20:00:01.094Z"
     },
     "cal-7573cc49cf55491bb32a6a43edf0": {
       "notifiedAt": "2026-12-19T13:44:23Z",

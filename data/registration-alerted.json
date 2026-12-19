@@ -1,14 +1,6 @@
 {
   "initialized": true,
   "alerted": {
-    "cal-3177034ca25e43b4ae31989f4b74": {
-      "notifiedAt": "2026-09-20T18:00:03Z",
-      "registrationOpenedAt": "2026-09-20T18:00:00.000Z",
-      "title": "IPT Middle School",
-      "startDatetime": "2026-09-27T12:00:00.000Z",
-      "issueNumber": 100,
-      "issueClosedAt": "2026-09-21T18:07:23.547Z"
-    },
     "cal-5945e9b53ce549a78b94235a17f8": {
       "notifiedAt": "2026-09-20T19:00:02Z",
       "registrationOpenedAt": "2026-09-20T19:00:00.000Z",
@@ -2040,17 +2032,16 @@
       "startDatetime": "2026-12-23T15:00:00.000Z",
       "issueNumber": 410,
       "issueClosedAt": "2026-12-17T23:30:21.099Z"
+    },
+    "cal-dcf3d0fd26034882ada28026e3c3": {
+      "notifiedAt": "2026-12-19T18:00:06Z",
+      "registrationOpenedAt": "2026-12-19T18:00:00.000Z",
+      "title": "MS/HS Skills",
+      "startDatetime": "2026-12-26T11:00:00.000Z",
+      "issueNumber": 414
     }
   },
   "advanceAlerted": {
-    "cal-3177034ca25e43b4ae31989f4b74": {
-      "notifiedAt": "2026-09-19T15:31:44Z",
-      "registrationOpenedAt": "2026-09-20T18:00:00.000Z",
-      "title": "IPT Middle School",
-      "startDatetime": "2026-09-27T12:00:00.000Z",
-      "issueNumber": 96,
-      "issueClosedAt": "2026-09-20T19:00:01.080Z"
-    },
     "cal-5945e9b53ce549a78b94235a17f8": {
       "notifiedAt": "2026-09-19T15:31:44Z",
       "registrationOpenedAt": "2026-09-20T19:00:00.000Z",
@@ -4096,6 +4087,20 @@
       "title": "Shot Doctor - Middle School (+HS)",
       "startDatetime": "2026-12-26T13:00:00.000Z",
       "issueNumber": 411
+    },
+    "cal-7573cc49cf55491bb32a6a43edf0": {
+      "notifiedAt": "2026-12-19T13:44:23Z",
+      "registrationOpenedAt": "2026-12-20T19:00:00.000Z",
+      "title": "IPT Middle School",
+      "startDatetime": "2026-12-27T12:00:00.000Z",
+      "issueNumber": 413
+    },
+    "cal-fde8d4f6520e40a1b0373dbd2963": {
+      "notifiedAt": "2026-12-19T13:44:23Z",
+      "registrationOpenedAt": "2026-12-20T20:00:00.000Z",
+      "title": "MS/HS Skills",
+      "startDatetime": "2026-12-27T13:00:00.000Z",
+      "issueNumber": 413
     }
   }
 }

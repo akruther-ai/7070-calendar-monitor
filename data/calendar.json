@@ -1881,9 +1881,9 @@
         "__typename": "CalendarItemLocation"
       },
       "mainCoach": {
-        "userUuid": "usr_8d1673989c54e7",
-        "firstName": "Jonathan",
-        "lastName": "Scott",
+        "userUuid": "usr_621db437f1d1a5",
+        "firstName": "Blake",
+        "lastName": "Marshall",
         "__typename": "Profile"
       },
       "assistantCoach": null,
@@ -1907,9 +1907,9 @@
         "__typename": "CalendarItemLocation"
       },
       "mainCoach": {
-        "userUuid": "usr_8d1673989c54e7",
-        "firstName": "Jonathan",
-        "lastName": "Scott",
+        "userUuid": "usr_621db437f1d1a5",
+        "firstName": "Blake",
+        "lastName": "Marshall",
         "__typename": "Profile"
       },
       "assistantCoach": null,
@@ -1933,9 +1933,9 @@
         "__typename": "CalendarItemLocation"
       },
       "mainCoach": {
-        "userUuid": "usr_8d1673989c54e7",
-        "firstName": "Jonathan",
-        "lastName": "Scott",
+        "userUuid": "usr_621db437f1d1a5",
+        "firstName": "Blake",
+        "lastName": "Marshall",
         "__typename": "Profile"
       },
       "assistantCoach": null,
@@ -1959,9 +1959,9 @@
         "__typename": "CalendarItemLocation"
       },
       "mainCoach": {
-        "userUuid": "usr_8d1673989c54e7",
-        "firstName": "Jonathan",
-        "lastName": "Scott",
+        "userUuid": "usr_621db437f1d1a5",
+        "firstName": "Blake",
+        "lastName": "Marshall",
         "__typename": "Profile"
       },
       "assistantCoach": null,
@@ -1985,9 +1985,9 @@
         "__typename": "CalendarItemLocation"
       },
       "mainCoach": {
-        "userUuid": "usr_8d1673989c54e7",
-        "firstName": "Jonathan",
-        "lastName": "Scott",
+        "userUuid": "usr_621db437f1d1a5",
+        "firstName": "Blake",
+        "lastName": "Marshall",
         "__typename": "Profile"
       },
       "assistantCoach": null,

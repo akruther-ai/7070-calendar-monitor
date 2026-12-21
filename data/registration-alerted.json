@@ -4149,6 +4149,27 @@
       "title": "IPT Middle School",
       "startDatetime": "2026-12-28T19:30:00.000Z",
       "issueNumber": 417
+    },
+    "cal-e0c4c65b88bd4547abf2e5d79818": {
+      "notifiedAt": "2026-12-21T17:34:11Z",
+      "registrationOpenedAt": "2026-12-22T23:30:00.000Z",
+      "title": "Middle School Skills",
+      "startDatetime": "2026-12-29T16:30:00.000Z",
+      "issueNumber": 420
+    },
+    "cal-9505eb298c484d7ca070ffbb8cd7": {
+      "notifiedAt": "2026-12-21T17:34:11Z",
+      "registrationOpenedAt": "2026-12-23T00:30:00.000Z",
+      "title": "Middle School Skills",
+      "startDatetime": "2026-12-29T17:30:00.000Z",
+      "issueNumber": 420
+    },
+    "cal-98a53fbda06d4061a86816d19d6d": {
+      "notifiedAt": "2026-12-21T17:34:11Z",
+      "registrationOpenedAt": "2026-12-23T01:30:00.000Z",
+      "title": "MS/HS Skills",
+      "startDatetime": "2026-12-29T18:30:00.000Z",
+      "issueNumber": 420
     }
   }
 }

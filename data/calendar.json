@@ -1,8 +1,8 @@
 {
   "source": "https://7070athletics.pushpress.com/landing/calendar?framed=1",
   "timeZone": "America/Denver",
-  "requestedFrom": "2026-12-22",
-  "targetThrough": "2027-01-12",
+  "requestedFrom": "2026-12-23",
+  "targetThrough": "2027-01-13",
   "dateRange": {
     "startDate": "2026-12-20",
     "endDate": "2027-01-16"

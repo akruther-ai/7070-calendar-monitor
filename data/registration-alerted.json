@@ -2030,7 +2030,8 @@
       "registrationOpenedAt": "2026-12-22T02:30:00.000Z",
       "title": "IPT Middle School",
       "startDatetime": "2026-12-28T19:30:00.000Z",
-      "issueNumber": 424
+      "issueNumber": 424,
+      "issueClosedAt": "2026-12-23T03:39:59.252Z"
     },
     "cal-e0c4c65b88bd4547abf2e5d79818": {
       "notifiedAt": "2026-12-22T23:30:06Z",

@@ -2022,7 +2022,8 @@
       "registrationOpenedAt": "2026-12-22T01:30:00.000Z",
       "title": "MS/HS Skills",
       "startDatetime": "2026-12-28T18:30:00.000Z",
-      "issueNumber": 423
+      "issueNumber": 423,
+      "issueClosedAt": "2026-12-23T01:30:43.109Z"
     },
     "cal-d16b99890b6a4c5ab4ef1115acfb": {
       "notifiedAt": "2026-12-22T02:30:05Z",

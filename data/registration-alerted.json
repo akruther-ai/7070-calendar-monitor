@@ -4110,6 +4110,20 @@
       "title": "Middle Schools 5v5 Runs",
       "startDatetime": "2027-01-01T18:30:00.000Z",
       "issueNumber": 434
+    },
+    "cal-024a59e08dd546509383bdad77eb": {
+      "notifiedAt": "2026-12-25T15:49:32Z",
+      "registrationOpenedAt": "2026-12-26T18:00:00.000Z",
+      "title": "MS/HS Skills",
+      "startDatetime": "2027-01-02T11:00:00.000Z",
+      "issueNumber": 437
+    },
+    "cal-1fe8ef14d980442d8f8b06123398": {
+      "notifiedAt": "2026-12-25T15:49:32Z",
+      "registrationOpenedAt": "2026-12-26T19:00:00.000Z",
+      "title": "IPT Middle School",
+      "startDatetime": "2027-01-02T12:00:00.000Z",
+      "issueNumber": 437
     }
   }
 }

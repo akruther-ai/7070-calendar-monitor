@@ -7,7 +7,7 @@
     "startDate": "2026-12-20",
     "endDate": "2027-01-16"
   },
-  "count": 284,
+  "count": 282,
   "items": [
     {
       "uuid": "cal-602e05b9f4614274bbbdc37a17f1",
@@ -1250,9 +1250,9 @@
         "__typename": "CalendarItemLocation"
       },
       "mainCoach": {
-        "userUuid": "usr_8d1673989c54e7",
-        "firstName": "Jonathan",
-        "lastName": "Scott",
+        "userUuid": "usr_be13dc6d763d30",
+        "firstName": "Mark",
+        "lastName": "VanderMeer",
         "__typename": "Profile"
       },
       "assistantCoach": null,
@@ -1276,9 +1276,9 @@
         "__typename": "CalendarItemLocation"
       },
       "mainCoach": {
-        "userUuid": "usr_8d1673989c54e7",
-        "firstName": "Jonathan",
-        "lastName": "Scott",
+        "userUuid": "usr_66ff25422cfabb",
+        "firstName": "LOGAN",
+        "lastName": "Boyer",
         "__typename": "Profile"
       },
       "assistantCoach": null,
@@ -1302,9 +1302,9 @@
         "__typename": "CalendarItemLocation"
       },
       "mainCoach": {
-        "userUuid": "usr_8d1673989c54e7",
-        "firstName": "Jonathan",
-        "lastName": "Scott",
+        "userUuid": "usr_66ff25422cfabb",
+        "firstName": "LOGAN",
+        "lastName": "Boyer",
         "__typename": "Profile"
       },
       "assistantCoach": null,
@@ -1328,9 +1328,9 @@
         "__typename": "CalendarItemLocation"
       },
       "mainCoach": {
-        "userUuid": "usr_8d1673989c54e7",
-        "firstName": "Jonathan",
-        "lastName": "Scott",
+        "userUuid": "usr_66ff25422cfabb",
+        "firstName": "LOGAN",
+        "lastName": "Boyer",
         "__typename": "Profile"
       },
       "assistantCoach": null,
@@ -1380,9 +1380,9 @@
         "__typename": "CalendarItemLocation"
       },
       "mainCoach": {
-        "userUuid": "usr_8d1673989c54e7",
-        "firstName": "Jonathan",
-        "lastName": "Scott",
+        "userUuid": "usr_66ff25422cfabb",
+        "firstName": "LOGAN",
+        "lastName": "Boyer",
         "__typename": "Profile"
       },
       "assistantCoach": null,
@@ -3542,7 +3542,12 @@
         "uuid": "location_139d2de9e2a0bf",
         "__typename": "CalendarItemLocation"
       },
-      "mainCoach": null,
+      "mainCoach": {
+        "userUuid": "ac130104cee48758d7145556887dac4f",
+        "firstName": "Keion",
+        "lastName": "Mitchem",
+        "__typename": "Profile"
+      },
       "assistantCoach": null,
       "__typename": "PublicCalendarItem"
     },
@@ -5046,7 +5051,12 @@
         "uuid": "location_139d2de9e2a0bf",
         "__typename": "CalendarItemLocation"
       },
-      "mainCoach": null,
+      "mainCoach": {
+        "userUuid": "ac130104cee48758d7145556887dac4f",
+        "firstName": "Keion",
+        "lastName": "Mitchem",
+        "__typename": "Profile"
+      },
       "assistantCoach": null,
       "__typename": "PublicCalendarItem"
     },
@@ -6346,27 +6356,6 @@
       "__typename": "PublicCalendarItem"
     },
     {
-      "uuid": "cal-1a3992ba905e43c0ba3ee6343761",
-      "title": "IPT HS Underclassmen",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2027-01-16T12:00:00.000Z",
-      "endDatetime": "2027-01-16T13:00:00.000Z",
-      "calendarItemType": {
-        "uuid": "calitemtype_5065014b3c347fa10a21",
-        "name": "I'M-Possible Training, HS Underclassmen",
-        "color": "#d0021b",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": null,
-      "assistantCoach": null,
-      "__typename": "PublicCalendarItem"
-    },
-    {
       "uuid": "cal-6ee65f475e664320a11c2dd17558",
       "title": "Shot Doctor - MS/HS",
       "type": "Class",
@@ -6389,27 +6378,6 @@
         "lastName": "Scott",
         "__typename": "Profile"
       },
-      "assistantCoach": null,
-      "__typename": "PublicCalendarItem"
-    },
-    {
-      "uuid": "cal-6711bd39fb084aab833f80aa91ee",
-      "title": "IPT HS Upperclassmen",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2027-01-16T13:00:00.000Z",
-      "endDatetime": "2027-01-16T14:00:00.000Z",
-      "calendarItemType": {
-        "uuid": "calitemtype_7a8ffd0d880a9c585521",
-        "name": "I'M-Possible Training, HS Upperclassmen",
-        "color": "#f8e71c",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": null,
       "assistantCoach": null,
       "__typename": "PublicCalendarItem"
     }

@@ -1,22 +1,6 @@
 {
   "initialized": true,
   "alerted": {
-    "cal-107e75b9135841afb6685167cc0e": {
-      "notifiedAt": "2026-09-27T18:00:03Z",
-      "registrationOpenedAt": "2026-09-27T18:00:00.000Z",
-      "title": "IPT Middle School",
-      "startDatetime": "2026-10-04T12:00:00.000Z",
-      "issueNumber": 122,
-      "issueClosedAt": "2026-09-28T21:53:43.625Z"
-    },
-    "cal-9d61ced23a614ceda0b4ef992852": {
-      "notifiedAt": "2026-09-27T19:00:04Z",
-      "registrationOpenedAt": "2026-09-27T19:00:00.000Z",
-      "title": "Middle School Skills ",
-      "startDatetime": "2026-10-04T13:00:00.000Z",
-      "issueNumber": 123,
-      "issueClosedAt": "2026-09-28T21:53:43.625Z"
-    },
     "cal-06d9e3fc2c6849db900eb2bcd840": {
       "notifiedAt": "2026-09-29T22:30:04Z",
       "registrationOpenedAt": "2026-09-29T22:30:00.000Z",
@@ -2045,25 +2029,23 @@
       "title": "Middle Schools 5v5 Runs",
       "startDatetime": "2027-01-01T18:30:00.000Z",
       "issueNumber": 440
+    },
+    "cal-024a59e08dd546509383bdad77eb": {
+      "notifiedAt": "2026-12-26T18:00:06Z",
+      "registrationOpenedAt": "2026-12-26T18:00:00.000Z",
+      "title": "MS/HS Skills",
+      "startDatetime": "2027-01-02T11:00:00.000Z",
+      "issueNumber": 442
+    },
+    "cal-1fe8ef14d980442d8f8b06123398": {
+      "notifiedAt": "2026-12-26T19:00:05Z",
+      "registrationOpenedAt": "2026-12-26T19:00:00.000Z",
+      "title": "IPT Middle School",
+      "startDatetime": "2027-01-02T12:00:00.000Z",
+      "issueNumber": 443
     }
   },
   "advanceAlerted": {
-    "cal-107e75b9135841afb6685167cc0e": {
-      "notifiedAt": "2026-09-26T16:00:03Z",
-      "registrationOpenedAt": "2026-09-27T18:00:00.000Z",
-      "title": "IPT Middle School",
-      "startDatetime": "2026-10-04T12:00:00.000Z",
-      "issueNumber": 118,
-      "issueClosedAt": "2026-09-27T19:00:02.670Z"
-    },
-    "cal-9d61ced23a614ceda0b4ef992852": {
-      "notifiedAt": "2026-09-26T16:00:03Z",
-      "registrationOpenedAt": "2026-09-27T19:00:00.000Z",
-      "title": "Middle School Skills ",
-      "startDatetime": "2026-10-04T13:00:00.000Z",
-      "issueNumber": 118,
-      "issueClosedAt": "2026-09-27T19:00:02.670Z"
-    },
     "cal-06d9e3fc2c6849db900eb2bcd840": {
       "notifiedAt": "2026-09-28T21:53:45Z",
       "registrationOpenedAt": "2026-09-29T22:30:00.000Z",
@@ -4094,14 +4076,30 @@
       "registrationOpenedAt": "2026-12-26T18:00:00.000Z",
       "title": "MS/HS Skills",
       "startDatetime": "2027-01-02T11:00:00.000Z",
-      "issueNumber": 437
+      "issueNumber": 437,
+      "issueClosedAt": "2026-12-26T19:00:01.088Z"
     },
     "cal-1fe8ef14d980442d8f8b06123398": {
       "notifiedAt": "2026-12-25T15:49:32Z",
       "registrationOpenedAt": "2026-12-26T19:00:00.000Z",
       "title": "IPT Middle School",
       "startDatetime": "2027-01-02T12:00:00.000Z",
-      "issueNumber": 437
+      "issueNumber": 437,
+      "issueClosedAt": "2026-12-26T19:00:01.088Z"
+    },
+    "cal-3c7b4603e04c41ad8c49c94435d7": {
+      "notifiedAt": "2026-12-26T17:39:11Z",
+      "registrationOpenedAt": "2026-12-27T19:00:00.000Z",
+      "title": "IPT Middle School",
+      "startDatetime": "2027-01-03T12:00:00.000Z",
+      "issueNumber": 441
+    },
+    "cal-e5cf9c4f8bbe4a4d87555507566a": {
+      "notifiedAt": "2026-12-26T17:39:11Z",
+      "registrationOpenedAt": "2026-12-27T20:00:00.000Z",
+      "title": "MS/HS Skills",
+      "startDatetime": "2027-01-03T13:00:00.000Z",
+      "issueNumber": 441
     }
   }
 }

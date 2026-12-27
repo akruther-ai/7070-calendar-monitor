@@ -2014,21 +2014,24 @@
       "registrationOpenedAt": "2026-12-25T23:30:00.000Z",
       "title": "Middle School Skills",
       "startDatetime": "2027-01-01T16:30:00.000Z",
-      "issueNumber": 438
+      "issueNumber": 438,
+      "issueClosedAt": "2026-12-27T01:51:09.534Z"
     },
     "cal-2e5a88ac3e854d8d8f7f5f88d3e3": {
       "notifiedAt": "2026-12-26T00:30:05Z",
       "registrationOpenedAt": "2026-12-26T00:30:00.000Z",
       "title": "MS/HS Skills",
       "startDatetime": "2027-01-01T17:30:00.000Z",
-      "issueNumber": 439
+      "issueNumber": 439,
+      "issueClosedAt": "2026-12-27T01:51:09.534Z"
     },
     "cal-e6cd9ef5e2644e22b516bf7ceca5": {
       "notifiedAt": "2026-12-26T01:30:05Z",
       "registrationOpenedAt": "2026-12-26T01:30:00.000Z",
       "title": "Middle Schools 5v5 Runs",
       "startDatetime": "2027-01-01T18:30:00.000Z",
-      "issueNumber": 440
+      "issueNumber": 440,
+      "issueClosedAt": "2026-12-27T01:51:09.534Z"
     },
     "cal-024a59e08dd546509383bdad77eb": {
       "notifiedAt": "2026-12-26T18:00:06Z",

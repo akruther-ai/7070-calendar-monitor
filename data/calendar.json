@@ -1,8 +1,8 @@
 {
   "source": "https://7070athletics.pushpress.com/landing/calendar?framed=1",
   "timeZone": "America/Denver",
-  "requestedFrom": "2026-12-28",
-  "targetThrough": "2027-01-18",
+  "requestedFrom": "2026-12-29",
+  "targetThrough": "2027-01-19",
   "dateRange": {
     "startDate": "2026-12-27",
     "endDate": "2027-01-23"
@@ -2842,10 +2842,7 @@
         "color": "#61BAFC",
         "__typename": "CalendarItemType"
       },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
+      "location": null,
       "mainCoach": null,
       "assistantCoach": null,
       "__typename": "PublicCalendarItem"
@@ -4478,10 +4475,7 @@
         "color": "#9B00FF",
         "__typename": "CalendarItemType"
       },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
+      "location": null,
       "mainCoach": {
         "userUuid": "ac130104cee48758d7145556887dac4f",
         "firstName": "Keion",
@@ -4575,10 +4569,7 @@
         "color": "#61BAFC",
         "__typename": "CalendarItemType"
       },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
+      "location": null,
       "mainCoach": null,
       "assistantCoach": null,
       "__typename": "PublicCalendarItem"

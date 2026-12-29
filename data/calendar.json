@@ -7,7 +7,7 @@
     "startDate": "2026-12-27",
     "endDate": "2027-01-23"
   },
-  "count": 287,
+  "count": 288,
   "items": [
     {
       "uuid": "cal-de91b4ad3c7443c299016d1cdbba",
@@ -5910,6 +5910,32 @@
         "__typename": "CalendarItemLocation"
       },
       "mainCoach": null,
+      "assistantCoach": null,
+      "__typename": "PublicCalendarItem"
+    },
+    {
+      "uuid": "cal-f380377344ad4a0095f5774634e9",
+      "title": "7070 Rookie Hoops League",
+      "type": "Event",
+      "isAllDay": true,
+      "startDatetime": "2027-01-19T00:00:00.000Z",
+      "endDatetime": "2027-02-20T23:59:00.000Z",
+      "calendarItemType": {
+        "uuid": "cit_00000000000000",
+        "name": "General",
+        "color": "#1A90D8",
+        "__typename": "CalendarItemType"
+      },
+      "location": {
+        "uuid": "location_139d2de9e2a0bf",
+        "__typename": "CalendarItemLocation"
+      },
+      "mainCoach": {
+        "userUuid": "usr_6965753f8ed692c3542549a68b28688a",
+        "firstName": "Will",
+        "lastName": "Seibold",
+        "__typename": "Profile"
+      },
       "assistantCoach": null,
       "__typename": "PublicCalendarItem"
     },

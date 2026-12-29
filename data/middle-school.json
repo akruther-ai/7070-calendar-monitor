@@ -1009,7 +1009,10 @@
         "color": "#9B00FF",
         "__typename": "CalendarItemType"
       },
-      "location": null,
+      "location": {
+        "uuid": "location_139d2de9e2a0bf",
+        "__typename": "CalendarItemLocation"
+      },
       "mainCoach": {
         "userUuid": "ac130104cee48758d7145556887dac4f",
         "firstName": "Keion",

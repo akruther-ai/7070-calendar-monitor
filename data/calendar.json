@@ -7,7 +7,7 @@
     "startDate": "2026-12-27",
     "endDate": "2027-01-23"
   },
-  "count": 288,
+  "count": 286,
   "items": [
     {
       "uuid": "cal-de91b4ad3c7443c299016d1cdbba",
@@ -1004,27 +1004,6 @@
       "__typename": "PublicCalendarItem"
     },
     {
-      "uuid": "cal-c2f99894578e425dab66247c232e",
-      "title": "Shooting Machine",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-12-30T17:00:00.000Z",
-      "endDatetime": "2026-12-30T17:30:00.000Z",
-      "calendarItemType": {
-        "uuid": "a0ed7304a452376769ab4c4666cdf828",
-        "name": "Shooting Machine Access",
-        "color": "#61BAFC",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": null,
-      "assistantCoach": null,
-      "__typename": "PublicCalendarItem"
-    },
-    {
       "uuid": "cal-f96cfef42e864b08b314f9bbe657",
       "title": "Shooting Machine",
       "type": "Class",
@@ -1218,27 +1197,6 @@
         "userUuid": "usr_8d1673989c54e7",
         "__typename": "Profile"
       },
-      "__typename": "PublicCalendarItem"
-    },
-    {
-      "uuid": "cal-968102991b064e71b4264224e62d",
-      "title": "Shooting Machine",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-12-30T19:00:00.000Z",
-      "endDatetime": "2026-12-30T19:30:00.000Z",
-      "calendarItemType": {
-        "uuid": "a0ed7304a452376769ab4c4666cdf828",
-        "name": "Shooting Machine Access",
-        "color": "#61BAFC",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": null,
-      "assistantCoach": null,
       "__typename": "PublicCalendarItem"
     },
     {

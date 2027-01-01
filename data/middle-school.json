@@ -8,7 +8,7 @@
     "endDate": "2027-01-23"
   },
   "filter": "current/future item where title or calendarItemType.name contains \"middle school\" (case-insensitive)",
-  "count": 55,
+  "count": 54,
   "items": [
     {
       "uuid": "cal-fab568a411c348c385cfb061f022",
@@ -31,32 +31,6 @@
         "userUuid": "ac130104cee48758d7145556887dac4f",
         "firstName": "Keion",
         "lastName": "Mitchem",
-        "__typename": "Profile"
-      },
-      "assistantCoach": null,
-      "__typename": "PublicCalendarItem"
-    },
-    {
-      "uuid": "cal-32105b60cf0b4ff0b818b18f3947",
-      "title": "Shot Doctor - Middle School (+HS)",
-      "type": "Class",
-      "isAllDay": false,
-      "startDatetime": "2026-12-31T19:30:00.000Z",
-      "endDatetime": "2026-12-31T20:30:00.000Z",
-      "calendarItemType": {
-        "uuid": "calitemtype_74d9f810e50311f19e2f12ed770fe3b1",
-        "name": "Shot Doc - MS/HS",
-        "color": "#9b9b9b",
-        "__typename": "CalendarItemType"
-      },
-      "location": {
-        "uuid": "location_139d2de9e2a0bf",
-        "__typename": "CalendarItemLocation"
-      },
-      "mainCoach": {
-        "userUuid": "usr_8d1673989c54e7",
-        "firstName": "Jonathan",
-        "lastName": "Scott",
         "__typename": "Profile"
       },
       "assistantCoach": null,

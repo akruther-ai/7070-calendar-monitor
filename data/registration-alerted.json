@@ -1982,14 +1982,16 @@
       "registrationOpenedAt": "2026-12-31T23:30:00.000Z",
       "title": "Middle School Skills",
       "startDatetime": "2027-01-07T16:30:00.000Z",
-      "issueNumber": 457
+      "issueNumber": 457,
+      "issueClosedAt": "2027-01-02T00:14:05.296Z"
     },
     "cal-6cc74bfc7fd348ec9304f20321e3": {
       "notifiedAt": "2027-01-01T00:30:05Z",
       "registrationOpenedAt": "2027-01-01T00:30:00.000Z",
       "title": "Middle School Skills",
       "startDatetime": "2027-01-07T17:30:00.000Z",
-      "issueNumber": 458
+      "issueNumber": 458,
+      "issueClosedAt": "2027-01-02T01:30:01.045Z"
     },
     "cal-c34bd87bd4774b23be4e7d82ab1c": {
       "notifiedAt": "2027-01-01T01:30:06Z",
@@ -2004,6 +2006,20 @@
       "title": "Middle School Skills",
       "startDatetime": "2027-01-08T16:30:00.000Z",
       "issueNumber": 461
+    },
+    "cal-9b0c04df81914144a1280966dfb1": {
+      "notifiedAt": "2027-01-02T00:30:06Z",
+      "registrationOpenedAt": "2027-01-02T00:30:00.000Z",
+      "title": "MS/HS Skills",
+      "startDatetime": "2027-01-08T17:30:00.000Z",
+      "issueNumber": 462
+    },
+    "cal-357a66fa99b44e6e8ac3579761b3": {
+      "notifiedAt": "2027-01-02T01:30:05Z",
+      "registrationOpenedAt": "2027-01-02T01:30:00.000Z",
+      "title": "Middle Schools 5v5 Runs",
+      "startDatetime": "2027-01-08T18:30:00.000Z",
+      "issueNumber": 463
     }
   },
   "advanceAlerted": {
@@ -4005,21 +4021,24 @@
       "registrationOpenedAt": "2027-01-01T23:30:00.000Z",
       "title": "Middle School Skills",
       "startDatetime": "2027-01-08T16:30:00.000Z",
-      "issueNumber": 456
+      "issueNumber": 456,
+      "issueClosedAt": "2027-01-02T01:30:01.045Z"
     },
     "cal-9b0c04df81914144a1280966dfb1": {
       "notifiedAt": "2026-12-31T22:31:11Z",
       "registrationOpenedAt": "2027-01-02T00:30:00.000Z",
       "title": "MS/HS Skills",
       "startDatetime": "2027-01-08T17:30:00.000Z",
-      "issueNumber": 456
+      "issueNumber": 456,
+      "issueClosedAt": "2027-01-02T01:30:01.045Z"
     },
     "cal-357a66fa99b44e6e8ac3579761b3": {
       "notifiedAt": "2026-12-31T22:31:11Z",
       "registrationOpenedAt": "2027-01-02T01:30:00.000Z",
       "title": "Middle Schools 5v5 Runs",
       "startDatetime": "2027-01-08T18:30:00.000Z",
-      "issueNumber": 456
+      "issueNumber": 456,
+      "issueClosedAt": "2027-01-02T01:30:01.045Z"
     },
     "cal-abce0a6151d64cf9994cc2fe1372": {
       "notifiedAt": "2027-01-01T18:58:44Z",
